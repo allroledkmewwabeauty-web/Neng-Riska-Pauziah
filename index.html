@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Happy Birthday Pauziah✨</title>
+  <link rel="stylesheet" href="style.css">
+
+  <style>
+    /* OVERLAY */
+    #musicOverlay {
+      position: fixed;
+      inset: 0;
+      background: rgba(0, 0, 0, 0.8);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      z-index: 9999;
+    }
+
+    .overlay-box {
+      text-align: center;
+      color: #fff;
+    }
+
+    .overlay-box h4 {
+      font-size: 2.5rem;
+      margin-bottom: 10px;
+    }
+
+    .overlay-box p {
+      margin-bottom: 20px;
+    }
+
+    #openBtn {
+      padding: 14px 40px;
+      font-size: 1rem;
+      border: none;
+      border-radius: 30px;
+      background: gold;
+      color: #000;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    #openBtn:hover {
+      background: #b89b5e;
+    }
+  </style>
+</head>
+<body>
+
+<!-- MUSIK -->
+<audio id="music" loop>
+  <source src="Birthday-Pauziah.mp3" type="audio/mpeg">
+</audio>
+
+<!-- OVERLAY -->
+<div id="musicOverlay">
+  <div class="overlay-box">
+    <h4>Happy Birthday Madam 🎈🎂🎉</h4>
+    <button id="openBtn">Buka Landing Page</button>
+  </div>
+</div>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="luxury-card">
+    <span class="gold-line"></span>
+    <h1>Happy Birthday</h1>
+    <h2>Neng Riska Pauziah</h2>
+    <p>
+      May this new year of your life bring you peace, success, and endless blessings
+    </p>
+    <p>Stay kind, stay positive, and keep shining wherever you go</p>
+    <span class="gold-line"></span>
+  </div>
+</section>
+
+<!-- UCAPAN -->
+<section class="wish">
+  <h2>Send Your Wishes ✨</h2>
+
+  <form id="wishForm">
+    <input type="text" id="name" placeholder="Your Name" required>
+    <textarea id="message" placeholder="Write a beautiful wish..." required></textarea>
+    <button type="submit">Send Wish</button>
+  </form>
+
+  <div id="wishList">
+    <h3>Warm Wishes 🤍</h3>
+  </div>
+</section>
+
+<!-- SHARE WHATSAPP -->
+<div class="share-wa">
+  <a
+    href="https://wa.me/+6283870442837?text=Selamat%20Ulang%20Tahun%20Neng%20Riska%20Pauziah%20❀%20Semoga%20selalu%20bahagia%20dan%20diberkahi"
+    target="_blank"
+  >
+    💬 Kirim Ucapan via WhatsApp
+  </a>
+</div>
+
+<footer>
+  <p>Created By Dinosaurus Mewwa</p>
+</footer>
+
+<script>
+  const music = document.getElementById("music");
+  const overlay = document.getElementById("musicOverlay");
+  const openBtn = document.getElementById("openBtn");
+
+  openBtn.addEventListener("click", () => {
+    music.play();
+    overlay.style.display = "none";
+  });
+</script>
+
+<script src="https://www.gstatic.com/firebasejs/10.7.1/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.7.1/firebase-firestore-compat.js"></script>
+<script src="script.js"></script>
+
+<!-- JAM & TANGGAL -->
+<script>
+  const dateEl = document.createElement("div");
+  dateEl.style.marginTop = "12px";
+  dateEl.style.color = "#888";
+  document.querySelector(".luxury-card").appendChild(dateEl);
+
+  setInterval(() => {
+    dateEl.innerText = new Date().toLocaleString("id-ID", {
+      weekday: "long",
+      year: "numeric",
+      month: "long",
+      day: "numeric",
+      hour: "2-digit",
+      minute: "2-digit",
+      second: "2-digit"
+    });
+  }, 1000);
+</script>
+
+</body>
+</html>

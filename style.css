@@ -1,0 +1,166 @@
+* {
+  box-sizing: border-box;
+  font-family: "Playfair Display", "Georgia", serif;
+}
+
+body {
+  margin: 0;
+  background: linear-gradient(135deg, #fbf7f2, #f3eadf);
+  color: #3f3f3f;
+  overflow-x: hidden;
+}
+
+/* HERO */
+.hero {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.luxury-card {
+  background: rgba(255,255,255,0.95);
+  padding: 60px 50px;
+  text-align: center;
+  border-radius: 28px;
+  max-width: 520px;
+  box-shadow: 0 30px 60px rgba(0,0,0,0.08);
+}
+
+.luxury-card h1 {
+  font-size: 2.8rem;
+  letter-spacing: 2px;
+  color: #b89b5e;
+}
+
+.luxury-card h2 {
+  font-size: 2.1rem;
+  margin: 15px 0;
+}
+
+.luxury-card p {
+  font-size: 1.1rem;
+  line-height: 1.8;
+  color: #666;
+}
+
+.gold-line {
+  display: block;
+  width: 60px;
+  height: 2px;
+  background: linear-gradient(90deg, #d4af7a, #b89b5e);
+  margin: 20px auto;
+}
+
+/* UCAPAN */
+.wish {
+  background: #fff;
+  max-width: 850px;
+  margin: 70px auto;
+  padding: 60px 40px;
+  border-radius: 35px;
+  box-shadow: 0 25px 50px rgba(0,0,0,0.06);
+}
+
+.wish h2 {
+  text-align: center;
+  color: #b89b5e;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  margin-top: 25px;
+}
+
+input, textarea {
+  padding: 16px;
+  border-radius: 14px;
+  border: 1px solid #e5e0d8;
+  font-size: 1rem;
+}
+
+button {
+  background: linear-gradient(135deg, #b89b5e, #d4af7a);
+  color: white;
+  border: none;
+  padding: 16px;
+  border-radius: 18px;
+  font-size: 1rem;
+  cursor: pointer;
+}
+
+.card {
+  background: #faf7f2;
+  border-left: 5px solid #d4af7a;
+  padding: 18px;
+  border-radius: 16px;
+  margin-top: 18px;
+}
+
+/* FOOTER */
+footer {
+  text-align: center;
+  padding: 35px;
+  color: #888;
+}
+
+/* RESPONSIVE */
+@media (max-width: 600px) {
+  .luxury-card {
+    padding: 40px 25px;
+  }
+
+  .luxury-card h1 {
+    font-size: 2.2rem;
+  }
+
+  .luxury-card h2 {
+    font-size: 1.6rem;
+  }
+}
+
+/* SHARE WHATSAPP */
+.share-wa {
+  margin-top: 30px;
+  text-align: center;
+}
+
+.share-wa a {
+  display: inline-block;
+  padding: 14px 28px;
+  border-radius: 30px;
+  background: linear-gradient(135deg, #25D366, #128C7E);
+  color: white;
+  font-size: 1rem;
+  font-weight: 500;
+  text-decoration: none;
+  box-shadow: 0 10px 25px rgba(18,140,126,0.35);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.share-wa a:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 14px 30px rgba(18,140,126,0.45);
+}
+
+.wish-card {
+  background: rgba(255,255,255,0.85);
+  padding: 15px;
+  margin: 10px 0;
+  border-radius: 12px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+.wish-card strong {
+  color: #ff4081;
+}
+
+/* CONFETTI (TIDAK BLOK KLIK) */
+.confetti {
+  position: fixed;
+  top: -20px;
+  pointer-events: none;
+  z-index: 1;
+}
